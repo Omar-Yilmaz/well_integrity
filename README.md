@@ -17,3 +17,10 @@ Interactive **Multi-Finger Caliper (MFC)** wellbore integrity log visualization 
 pip install -r requirements.txt
 streamlit run Well_Integrity.py
 ```
+
+---
+
+## Author & License
+
+**Omar Yilmaz** — Department of Petroleum Engineering, University of Kirkuk ([GitHub](https://github.com/Omar-Yilmaz))  
+Licensed under the [MIT License](./LICENSE).
